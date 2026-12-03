@@ -14,6 +14,10 @@ Exemplo:
 OBS: Use em conjunto com o /rename pra identificar a sessão atual
 Boa pratica é fazer um commit antes
 
+/plugin
+
+/reload-plugin
+
 #MCP
 
 No terminal
