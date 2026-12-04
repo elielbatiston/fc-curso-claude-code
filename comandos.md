@@ -72,3 +72,7 @@ Após
 ```
 /loop Leia o checklist em design.md e pegue o PRIMEIRO componente ainda com [ ]. Implemente-o em src/components/ usando SOMENTE os tokens do design.md (nada de hardcoded). Rode o build para confirmar que compila. Marque o item como [x] no desing.md. Se todos já estiverem [x], responda apenas "CONCLUIDO" e não faça mais nada.
 ```
+
+# Unificando /goal com /loop
+
+/goal todos os itens do checklist em design.md estao marcados [x] e o build passa /loop implemente o proximo componente [ ] do design.md usando so tokens, rode o build e marque [x] ao concluir
