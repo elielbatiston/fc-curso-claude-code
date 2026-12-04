@@ -20,6 +20,8 @@ Boa pratica é fazer um commit antes
 
 /resume = serve pra você voltar para alguma seção
 
+/diff = verifica o que mudou
+
 # MCP
 
 No terminal
@@ -120,4 +122,26 @@ Caso não apareça de um /reload-skills ou /reload-plugins que vai aparecer.
 
 Uma configuração possivel é usar o /effort e colocar ultracode que então eu permito o claude decidir se usa ou não o workflow
 
+# Simplify
+
+O objetivo dele é pegar o arquivo em questão ou arquivos em questão, verificar o que foi alterado e então fazer um mini code review.
+
+Ele vai disparar 3 agentes em paralelo cada um por um angulo e depois ele vai aplicar as correções sozinho.
+
+exemplo
+
+/simplify <nome-arquivo> ou /simplify <nome-diretorio>
+
+# Verify
+
+No projeto a gente não tem como comprovar que os testes gerados não foram feitos de forma fake ou seja foi gerado apenas um true ou algo mocado para fingir que tá testando ou simplesmente dando um skip no teste.
+
+Pra fazer essa validação a gente usa o verify que vai provar que aquele teste ou ação está funcional. Ele vai realmente executar. Inclusive ele executa num browser real.
+
+exemplo de uso
+```
+/verify o formulario de login envia e redireciona para a dashboard. Dados a serem utilizados: const USER = {email: 'admin@demo.com', password: '1234'};
+```
+
+O simplify e o verify são muito uteis para serem usados antes do commit.
 
