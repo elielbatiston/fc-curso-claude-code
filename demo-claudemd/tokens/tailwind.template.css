@@ -1,0 +1,23 @@
+/*
+ * Template do @terrazzo/plugin-tailwind. Gera src/styles/tailwind-theme.css.
+ *
+ * O @theme só registra as utilities (bg-surface, text-text-muted, rounded-md...).
+ * Os valores reais vêm de src/styles/tokens.css, que fica fora de camada e
+ * vence o @layer theme do Tailwind. Por isso a troca de tema (data-theme ou
+ * prefers-color-scheme) já funciona sem repetir o tema escuro aqui.
+ */
+@theme {
+  @tz (theme: "light");
+}
+
+/* `dark:` segue a mesma regra do tokens.css: atributo explícito ou sistema. */
+@custom-variant dark {
+  &:where([data-theme="dark"], [data-theme="dark"] *) {
+    @slot;
+  }
+  @media (prefers-color-scheme: dark) {
+    &:where(:root:not([data-theme="light"]), :root:not([data-theme="light"]) *) {
+      @slot;
+    }
+  }
+}

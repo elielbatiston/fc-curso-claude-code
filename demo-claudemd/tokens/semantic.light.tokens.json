@@ -1,0 +1,60 @@
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
+  "color": {
+    "$type": "color",
+    "primary": {
+      "$value": "{palette.primary.600}"
+    },
+    "primary-hover": {
+      "$value": "{palette.primary.700}"
+    },
+    "primary-subtle": {
+      "$value": "{palette.primary.50}"
+    },
+    "on-primary": {
+      "$value": "{palette.neutral.0}"
+    },
+    "bg": {
+      "$value": "{palette.neutral.50}"
+    },
+    "surface": {
+      "$value": "{palette.neutral.0}"
+    },
+    "border": {
+      "$value": "{palette.neutral.200}"
+    },
+    "border-strong": {
+      "$value": "{palette.neutral.300}"
+    },
+    "text": {
+      "$value": "{palette.neutral.700}"
+    },
+    "text-strong": {
+      "$value": "{palette.neutral.900}"
+    },
+    "text-muted": {
+      "$value": "{palette.neutral.500}"
+    },
+    "danger": {
+      "$value": "{palette.danger.500}"
+    },
+    "danger-text": {
+      "$value": "{palette.danger.700}"
+    },
+    "danger-subtle": {
+      "$value": "{palette.danger.50}"
+    },
+    "success": {
+      "$value": "{palette.success.500}"
+    },
+    "success-text": {
+      "$value": "{palette.success.700}"
+    },
+    "success-subtle": {
+      "$value": "{palette.success.50}"
+    },
+    "focus-ring": {
+      "$value": "{palette.primary.500}"
+    }
+  }
+}

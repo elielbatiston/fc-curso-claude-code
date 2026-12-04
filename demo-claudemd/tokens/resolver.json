@@ -1,0 +1,21 @@
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/resolver.json",
+  "version": "2025.10",
+  "description": "Resolver do design system: primitivos + tema (light/dark).",
+  "resolutionOrder": [
+    {
+      "type": "set",
+      "name": "primitives",
+      "sources": [{ "$ref": "./primitives.tokens.json" }]
+    },
+    {
+      "type": "modifier",
+      "name": "theme",
+      "default": "light",
+      "contexts": {
+        "light": [{ "$ref": "./semantic.light.tokens.json" }],
+        "dark": [{ "$ref": "./semantic.dark.tokens.json" }]
+      }
+    }
+  ]
+}

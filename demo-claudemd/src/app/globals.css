@@ -1,4 +1,6 @@
 @import "tailwindcss";
+/* Gerado pelo Terrazzo a partir de tokens/ (npm run tokens:build). */
+@import "../styles/tailwind-theme.css";
 
 :root {
   --background: #ffffff;

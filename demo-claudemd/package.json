@@ -4,10 +4,15 @@
   "private": true,
   "scripts": {
     "dev": "next dev -p 4000",
+    "predev": "npm run tokens:build",
     "build": "next build",
+    "prebuild": "npm run tokens:build",
     "start": "next start",
     "lint": "eslint",
-    "test": "vitest run"
+    "test": "vitest run",
+    "tokens:build": "tz build",
+    "tokens:check": "tz build && git diff --exit-code -- src/styles/",
+    "tokens:diff": "node scripts/tokens-diff.ts"
   },
   "dependencies": {
     "next": "16.5.0",
@@ -16,6 +21,9 @@
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
+    "@terrazzo/cli": "2.11.0",
+    "@terrazzo/plugin-css": "2.11.0",
+    "@terrazzo/plugin-tailwind": "2.11.0",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
