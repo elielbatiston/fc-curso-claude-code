@@ -76,3 +76,18 @@ Após
 # Unificando /goal com /loop
 
 /goal todos os itens do checklist em design.md estao marcados [x] e o build passa /loop implemente o proximo componente [ ] do design.md usando so tokens, rode o build e marque [x] ao concluir
+
+# Deep Research
+
+/deep-research
+Consome bastante tokens.
+Mas sintetiza diversos angulos do problema e faz a sintetização do resultado
+Ele chama subagents pra isso e o agente principal é o orquestrador coordenando
+
+Exemplo:
+/deep-research Compare estrategias de design tokens para um design system em React em 2026: tokens semantivos vs primitivos, formatos (JSON/W3C DTCG), ferramentas de build (Style Dictionary e alternativas) e como versionar tokens. Quero uma recomendação para um time pequeno.
+
+depois você pode salvar o resultado (RESEARCH.md) para começar a implementação com o seguinte prompt
+
+Gere o exemplo concreto de setup pro meu projeto Next.js
+
