@@ -7,8 +7,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - `npm run dev` — dev server on **port 4000** (not 3000; the README is outdated on this)
 - `npm run build` / `npm start` — production build and serve
 - `npm run lint` — ESLint (flat config in `eslint.config.mjs`, using `eslint-config-next`)
-
-There is no test framework configured.
+- `npm test` / `npx vitest run` — Vitest (config in `vitest.config.ts`, node environment, picks up `src/**/*.test.ts`; `@/*` alias is mirrored there)
 
 ## Environment
 
