@@ -18,6 +18,8 @@ Boa pratica é fazer um commit antes
 
 /reload-plugin
 
+/resume = serve pra você voltar para alguma seção
+
 # MCP
 
 No terminal
@@ -90,4 +92,32 @@ Exemplo:
 depois você pode salvar o resultado (RESEARCH.md) para começar a implementação com o seguinte prompt
 
 Gere o exemplo concreto de setup pro meu projeto Next.js
+
+# Dynamic Workflows
+
+Usado para não estourar contexto em trabalhos muito grandes
+É um script js que orquestra varias subagents em escala. Você nao escreve o script quem faz é o claude a partir da tarefa (prompt) que você escreve e então em runtime o codigo vai ser gerado e ele vai ser executado. 
+
+Ao ser executado ele vai gerenciar multiplos agentes, subagentes e tudo mais afim de resolver o problema enquanto a sessão principal fica livre pra você utilizar.
+
+Quando usamos o deep-research foi exatamente isso que aconteceu
+
+Existe uma diferença dos agentes do dynamic workflow dos agentes comuns. A diferença é quem segura o plano ou seja, um subagente comum o claude decide turno a turno tudo que passa pelo contexto dele. Já no workflow, o plano vai virar o codigo JS que eu havia falado para vocês.
+
+Para disparar um workflow você deve colocar a palavra workflow no seu prompt.
+
+exemplo de prompt:
+
+```
+use um workflow para auditar todas as rotas presentes no projeto que estao dentro de src/routes para encontrar rotas com falta de autenticacao e verifique de forma adversaria cada ocorrencia antes de relata-la
+```
+
+Depois você consegue dar um /workflows pra ver o que esta sendo feito. Nessa opção, tem a opção 'S' pra salvar o workflow assim, você consegue reutilizar quando necessario.
+
+Para reutilizar, você poderá dar um /nome-salvo e então você vai poder reexecutar.
+
+Caso não apareça de um /reload-skills ou /reload-plugins que vai aparecer.
+
+Uma configuração possivel é usar o /effort e colocar ultracode que então eu permito o claude decidir se usa ou não o workflow
+
 
